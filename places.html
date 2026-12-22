@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Places | Kolhapur Tourism</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <span class="logo">Kolhapur Tourism</span>
+    <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="places.html" class=active>Places</a><a href="contact.html">Contact</a></nav>
+  </header>
+  <main>
+    <h1>Places to Visit</h1>
+    <div class="filters">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="temple">Temples</button>
+      <button data-filter="history">History</button>
+      <button data-filter="nature">Nature</button>
+    </div>
+    <div class="grid">
+      <article class="card" data-type="temple">
+        <img src="images/mahalaxmi1.jpg" alt="Mahalaxmi Temple" loading="lazy">
+        <div class="info">
+        <span class="tag">Temple</span>
+        <h3>Mahalaxmi Temple</h3>
+        <p>The famous Ambabai temple in the heart of the city, known for its old stone carvings.</p>
+        </div>
+      </article>
+      <article class="card" data-type="nature">
+        <img src="images/rankala_lake1.jpg" alt="Rankala Lake" loading="lazy">
+        <div class="info">
+        <span class="tag">Nature</span>
+        <h3>Rankala Lake</h3>
+        <p>A popular spot for evening walks, sunsets and street food.</p>
+        </div>
+      </article>
+      <article class="card" data-type="history">
+        <img src="images/panhala1.jpg" alt="Panhala Fort" loading="lazy">
+        <div class="info">
+        <span class="tag">History</span>
+        <h3>Panhala Fort</h3>
+        <p>A hill fort about 20 km away, closely linked with Chhatrapati Shivaji Maharaj.</p>
+        </div>
+      </article>
+      <article class="card" data-type="temple">
+        <img src="images/Jyotiba1.jpg" alt="Jyotiba Temple" loading="lazy">
+        <div class="info">
+        <span class="tag">Temple</span>
+        <h3>Jyotiba Temple</h3>
+        <p>A hilltop temple near Kolhapur that draws large crowds during the Chaitra fair.</p>
+        </div>
+      </article>
+      <article class="card" data-type="history">
+        <img src="images/new_palace1.jpg" alt="New Palace" loading="lazy">
+        <div class="info">
+        <span class="tag">History</span>
+        <h3>New Palace</h3>
+        <p>A 19th century palace with a museum about the royal family of Kolhapur.</p>
+        </div>
+      </article>
+      <article class="card" data-type="nature">
+        <img src="images/dajipur1.jpg" alt="Dajipur Sanctuary" loading="lazy">
+        <div class="info">
+        <span class="tag">Nature</span>
+        <h3>Dajipur Sanctuary</h3>
+        <p>A forest in the Western Ghats, known for the Indian gaur.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer>Made by Atharv Namdev Wagh</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
